@@ -7,7 +7,7 @@ from datetime import datetime
 # CONFIGURATION
 # -----------------------------
 
-NETWORK = "172.31.112.0/20"
+NETWORK = "172.30.123.0/20"
 KNOWN_DEVICES_FILE = "known_devices.json"
 REPORT_FOLDER = "reports"
 REPORT_FILE = os.path.join(REPORT_FOLDER, "report.html")
